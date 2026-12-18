@@ -9,7 +9,7 @@
     "pnpm": ">=10.0.0"
   },
   "dependencies": {
-    "zod": "^4.6.5"
+    "zod": "^4.6.7"
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",
@@ -106,14 +106,14 @@
     "@types/node": "^26.0.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "concurrently": "^10.0.5",
-    "drizzle-orm": "^0.45.3",
+    "drizzle-orm": "^0.45.4",
     "lucia": "^3.2.2",
     "next-devtools-mcp": "0.4.0",
     "openai": "^7.28.0",
     "playwright": "^1.63.0",
     "railway": "3.12.0",
     "standardwebhooks": "^1.1.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "twilio": "^6.1.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.0.3"
